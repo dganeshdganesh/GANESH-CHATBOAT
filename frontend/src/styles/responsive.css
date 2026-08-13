@@ -1,0 +1,23 @@
+@media (max-width: 768px) {
+  .app-body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .search-row {
+    flex-direction: column;
+  }
+
+  .message-input {
+    flex-direction: column;
+  }
+
+  .msg {
+    max-width: 85%;
+  }
+}

@@ -1,0 +1,48 @@
+.body-wrapper{min-height:100vh;background:#ffffff}
+body{font-family: Arial, sans-serif; margin:0}
+.app-header{background:#ffffff;color:#111;padding:12px;border-bottom:1px solid #e6e6e6}
+.app-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 2vw, 2.1rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, #ff5f6d 0%, #ffc371 20%, #3ecf8e 40%, #5b8def 60%, #a855f7 80%, #ff5f6d 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 4px 18px rgba(91, 141, 239, 0.15);
+  animation: title-glow 4s ease-in-out infinite alternate;
+}
+@keyframes title-glow {
+  0% { filter: drop-shadow(0 0 0 rgba(91,141,239,0.1)); }
+  100% { filter: drop-shadow(0 0 12px rgba(168,85,247,0.25)); }
+}
+.app-body{display:flex;height:calc(100vh - 60px)}
+.sidebar{width:260px;border-right:1px solid #e6e6e6;padding:12px}
+.chat-container{display:flex;flex:1}
+.chat-main{flex:1;display:flex;flex-direction:column}
+.messages{flex:1;overflow:auto;padding:16px;background:#ffffff}
+.msg{margin-bottom:10px;padding:8px;border-radius:8px;max-width:70%}
+.msg.user{background:#d1e7ff;margin-left:auto}
+.msg.assistant{background:#fff;margin-right:auto}
+.message-input{display:flex;border-top:1px solid #e6e6e6;padding:8px}
+.message-input input{flex:1;padding:8px;margin-right:8px}
+.chat-plugins{width:220px;border-left:1px solid #e6e6e6;padding:12px;background:#ffffff}
+.plugin-panel .plugin-btn{display:block;margin:8px 0;padding:8px;width:100%}
+.searchbar{display:flex;margin-bottom:12px}
+.searchbar input{flex:1;padding:8px;margin-right:8px}
+
+.home-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;height:calc(100vh - 60px);text-align:center;background:white}
+.home-hero h1{font-size:36px;margin:0 0 8px}
+.home-hero p{color:#444;margin:0}
+
+.home-inner{max-width:900px;width:100%;padding:40px}
+.home-search{display:flex;margin-top:18px;justify-content:center}
+.home-search input{width:640px;padding:14px 16px;border-radius:999px;border:1px solid #e6e6e6;margin-right:8px;box-shadow:0 1px 3px rgba(16,24,40,0.06)}
+.home-search button{padding:12px 18px;border-radius:999px;background:#0f172a;color:#fff;border:none}
+.features{display:flex;gap:16px;margin-top:28px;justify-content:center}
+.feature{background:#fafafa;padding:16px;border-radius:8px;min-width:220px;text-align:left}
+.feature h4{margin:0 0 8px}
+.feature p{margin:0;color:#444}
+

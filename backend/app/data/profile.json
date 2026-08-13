@@ -1,0 +1,22 @@
+{
+  "name": "Ganesh",
+  "education": "Diploma in CSE at Akshaya Polytechnic; currently pursuing B.Tech in CSE at MS Ramaiah College, Bangalore",
+  "skills": ["DevOps", "Cloud", "Salesforce", "Cyber Security", "CSE", "Python", "NLP", "Linux", "CI/CD"],
+  "location": "Kallambella",
+  "college": "MS Ramaiah College, Bangalore",
+  "internship": "Salesforce internship",
+  "focus": ["DevOps", "Cloud", "NLP", "Automation", "Infrastructure as Code"],
+  "learning": "He is learning DevOps, cloud platforms, NLP, automation, and modern deployment practices.",
+  "cloud_knowledge": "Ganesh is learning cloud fundamentals like AWS, Azure, virtualization, IAM, containers, networking, and CI/CD. He understands that cloud computing helps teams deploy faster, scale reliably, and reduce infrastructure costs.",
+  "devops_knowledge": "Ganesh is learning DevOps practices such as Git, CI/CD pipelines, containerization with Docker, Kubernetes basics, automated testing, monitoring, and infrastructure automation.",
+  "devops_detailed": {
+    "definition": "DevOps is a combination of software development (Dev) and IT operations (Ops) that aims to shorten the systems development lifecycle and provide continuous delivery with high software quality.",
+    "core_practices": ["Continuous Integration (CI)", "Continuous Deployment (CD)", "Infrastructure as Code (IaC)", "Containerization", "Orchestration", "Monitoring and Logging", "Automated Testing"],
+    "tools": ["Git/GitHub", "Jenkins", "Docker", "Kubernetes", "Terraform", "Ansible", "Prometheus", "ELK Stack", "GitLab CI/CD"],
+    "cicd_pipelines": "Ganesh is learning to build CI/CD pipelines that automate testing, building, and deployment. He understands how code commits trigger automated tests, builds docker images, and deploys to production with zero-downtime deployments.",
+    "docker": "Docker helps in containerizing applications so they run the same way on any machine. Ganesh is learning Docker basics including images, containers, registries, and docker-compose for multi-container applications.",
+    "kubernetes": "Kubernetes is an orchestration platform for managing containerized applications at scale. Ganesh is learning pods, deployments, services, namespaces, and how K8s handles scaling and load balancing.",
+    "infrastructure_as_code": "IaC means managing infrastructure through code. Ganesh is learning tools like Terraform and Ansible to provision and manage cloud resources programmatically.",
+    "monitoring": "Ganesh understands the importance of monitoring and observability using tools like Prometheus, Grafana, ELK Stack to track application performance, logs, and metrics."
+  }
+}
