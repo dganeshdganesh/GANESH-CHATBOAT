@@ -1,0 +1,46 @@
+[tool.poetry]
+name = "chatboat"
+version = "1.0.0"
+description = "AI-powered chatbot application with RAG"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{include = "ai"}, {include = "backend"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.104.0"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+sqlalchemy = "^2.0.0"
+psycopg2-binary = "^2.9.0"
+python-dotenv = "^1.0.0"
+pydantic = "^2.0.0"
+pydantic-settings = "^2.0.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.6"
+aiofiles = "^23.2.0"
+langchain = "^0.1.0"
+openai = "^1.0.0"
+chromadb = "^0.4.0"
+sentence-transformers = "^2.2.0"
+torch = "^2.0.0"
+pymupdf = "^1.23.0"
+pandas = "^2.0.0"
+numpy = "^1.24.0"
+httpx = "^0.25.0"
+redis = "^5.0.0"
+celery = "^5.3.0"
+boto3 = "^1.28.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+black = "^23.10.0"
+flake8 = "^6.1.0"
+isort = "^5.12.0"
+mypy = "^1.6.0"
+pytest-cov = "^4.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
