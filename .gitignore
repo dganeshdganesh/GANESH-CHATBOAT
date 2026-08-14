@@ -20,3 +20,7 @@ env/
 .mypy_cache/
 
 .env.prod
+
+# Python cache
+__pycache__/
+*.py[cod]
